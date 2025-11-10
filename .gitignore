@@ -1,33 +1,32 @@
-# Global
-.DS_Store
-Thumbs.db
-*.log
-*.pid
-
-# Node/Expo
-node_modules/
-.expo/
-.expo-shared/
-web-build/
-dist/
-build/
-coverage/
-
 # Python
 __pycache__/
-*.pyc
+*.py[cod]
+*.pyo
 .venv/
-backend/.venv/
-.pytest_cache/
-.mypy_cache/
+venv/
+env/
 
-# Env & local DB
-.env
-backend/.env
-*.sqlite3
+# SQLite DB
 *.db
 backend/finance.db
 
-# IDE
+# Environment
+.env
+backend/.env
+
+# Node
+node_modules/
+frontend/node_modules/
+.expo/
+
+# Editor
 .vscode/
 .idea/
+.DS_Store
+
+# Logs
+*.log
+
+# Build
+dist/
+build/
