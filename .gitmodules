@@ -1,0 +1,3 @@
+[submodule "backend/app/addons/bill_analyse"]
+	path = backend/app/addons/bill_analyse
+	url = https://github.com/ANGJustinl/bill_analyse
